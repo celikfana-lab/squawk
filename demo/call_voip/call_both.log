@@ -1,0 +1,89 @@
+[   0.000] A: voip mode: dialing DTMF 5550199 (dial-up preamble)
+[   0.000] A: joined the call; played ANSam answer tone; beaconing (scrambled + training preamble)
+[  10.000] B: joined the call; played ANSam answer tone; listening (scrambled + training preamble)
+[  10.000] B: voip mode: answered after caller's DTMF dial
+[  11.700] A: handshake ESTABLISHED peer=b0b1b2b3 session=5fc932d2
+[  11.700] A: announced client identity: squawk/1.2 mode=voip raw=0
+[  11.700] A: session 5fc932d2; capability exchange starting
+[  11.700] A: CAPS offered: rates=9600/4800/2400 features=scrambler+training
+[  12.640] B: handshake ESTABLISHED peer=a0a1a2a3 session=5fc932d2
+[  12.640] B: announced client identity: squawk/1.2 mode=voip raw=0
+[  12.640] B: session 5fc932d2; capability exchange starting
+[  13.220] B: peer client identified: squawk/1.2 mode=voip raw=0
+[  13.260] A: peer client identified: squawk/1.2 mode=voip raw=0
+[  13.600] B: CAPS received (features=03); common rates=9600 4800 2400
+[  13.980] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.100] A: CAPS-ACK; common rates=9600 4800 2400
+[  14.120] A: probe: trying 9600 baud (tones 5400/13400 Hz)
+[  14.360] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.740] B: CAPS received (features=03); common rates=9600 4800 2400
+[  15.120] B: CAPS received (features=03); common rates=9600 4800 2400
+[  15.480] A: sent PROBE 0 on 9600
+[  15.500] B: TRY 9600 received; data phy ready, listening for probes
+[  15.540] A: sent PROBE 1 on 9600
+[  15.560] B: PROBE 0 received; ACK sent (rate usable)
+[  15.600] A: sent PROBE 2 on 9600
+[  15.660] A: sent PROBE 3 on 9600
+[  15.720] A: sent PROBE 4 on 9600
+[  15.800] A: probe 9600: 3/5 ACKs -> SELECTED (starting transfer)
+[  15.820] A: file chunk 1/32 sent (512 B)
+[  16.480] A: file chunk 2/32 sent (512 B)
+[  16.500] B: file chunk 1/32 received (512 B)
+[  17.060] A: file chunk 3/32 sent (512 B)
+[  17.640] A: file chunk 4/32 sent (512 B)
+[  18.240] A: file chunk 5/32 sent (512 B)
+[  18.820] A: file chunk 6/32 sent (512 B)
+[  18.840] B: file chunk 5/32 received (512 B)
+[  19.400] A: file chunk 7/32 sent (512 B)
+[  19.980] A: file chunk 8/32 sent (512 B)
+[  20.580] A: file chunk 9/32 sent (512 B)
+[  21.160] A: file chunk 10/32 sent (512 B)
+[  21.180] B: file chunk 9/32 received (512 B)
+[  21.740] A: file chunk 11/32 sent (512 B)
+[  22.320] A: file chunk 12/32 sent (512 B)
+[  22.920] A: file chunk 13/32 sent (512 B)
+[  23.500] A: file chunk 14/32 sent (512 B)
+[  23.520] B: file chunk 13/32 received (512 B)
+[  24.080] A: file chunk 15/32 sent (512 B)
+[  24.680] A: file chunk 16/32 sent (512 B)
+[  25.260] A: file chunk 17/32 sent (512 B)
+[  25.840] A: file chunk 18/32 sent (512 B)
+[  25.860] B: file chunk 17/32 received (512 B)
+[  26.420] A: file chunk 19/32 sent (512 B)
+[  27.020] A: file chunk 20/32 sent (512 B)
+[  27.600] A: file chunk 21/32 sent (512 B)
+[  28.180] A: file chunk 22/32 sent (512 B)
+[  28.200] B: file chunk 21/32 received (512 B)
+[  28.760] A: file chunk 23/32 sent (512 B)
+[  29.360] A: file chunk 24/32 sent (512 B)
+[  29.940] A: file chunk 25/32 sent (512 B)
+[  30.520] A: file chunk 26/32 sent (512 B)
+[  30.540] B: file chunk 25/32 received (512 B)
+[  31.120] A: file chunk 27/32 sent (512 B)
+[  31.700] A: file chunk 28/32 sent (512 B)
+[  32.280] A: file chunk 29/32 sent (512 B)
+[  32.860] A: file chunk 30/32 sent (512 B)
+[  32.880] B: file chunk 29/32 received (512 B)
+[  33.460] A: file chunk 31/32 sent (512 B)
+[  34.040] A: file chunk 32/32 sent (512 B)
+[  34.620] A: transfer complete; sent FILE-END (16384 bytes, 32 chunks, sha256=5505bec5...)
+[  34.640] B: file chunk 32/32 received (512 B)
+[  34.740] B: file complete: 16384 bytes, SHA-256 OK
+[  34.740] B:   sha256=
+[  34.740] B: sent FILE-OK; waiting for A's goodbye
+[  34.900] A: A: FILE-OK from peer (verify=good)
+[  34.920] A: TEARDOWN start (reason=0): sent BYE metadata
+[  34.920] A:   BYE v1 reason=0 dur=34.9s bytes=16384 chunks=32 baud=9600 session=5fc932d2 sha256=5505bec5a17233a42fe3b12aebecd5ab697aa4fb73565f018344d12fdb8374b9
+[  35.200] B: A says goodbye; metadata: BYE v1 reason=0 dur=34.9s bytes=16384 chunks=32 baud=9600 session=5fc932d2 sha256=5505bec5a17233a42fe3b12aebecd5ab697aa4fb73565f018344d12fdb8374b9
+[  35.200] B: TEARDOWN heard from peer; listening for GOODBYE/SK
+[  35.420] A: sent raw Morse GOODBYE (5620 ms)
+[  41.440] A: sent SK (end of contact)
+[  41.580] B: heard SK (end of contact); closing
+[  41.600] B: sent SK; closing
+[  41.620] B: heard SK (end of contact); closing
+[  41.660] B: heard SK (end of contact); closing
+[  41.740] A: heard SK (end of contact); closing
+[  41.780] A: heard SK (end of contact); closing
+[  42.860] A: closing
+[  42.860] A: call closed
+[  42.860] B: call closed

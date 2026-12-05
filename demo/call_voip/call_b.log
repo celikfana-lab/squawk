@@ -1,0 +1,33 @@
+[  10.000] B: joined the call; played ANSam answer tone; listening (scrambled + training preamble)
+[  10.000] B: voip mode: answered after caller's DTMF dial
+[  12.640] B: handshake ESTABLISHED peer=a0a1a2a3 session=5fc932d2
+[  12.640] B: announced client identity: squawk/1.2 mode=voip raw=0
+[  12.640] B: session 5fc932d2; capability exchange starting
+[  13.220] B: peer client identified: squawk/1.2 mode=voip raw=0
+[  13.600] B: CAPS received (features=03); common rates=9600 4800 2400
+[  13.980] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.360] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.740] B: CAPS received (features=03); common rates=9600 4800 2400
+[  15.120] B: CAPS received (features=03); common rates=9600 4800 2400
+[  15.500] B: TRY 9600 received; data phy ready, listening for probes
+[  15.560] B: PROBE 0 received; ACK sent (rate usable)
+[  16.500] B: file chunk 1/32 received (512 B)
+[  18.840] B: file chunk 5/32 received (512 B)
+[  21.180] B: file chunk 9/32 received (512 B)
+[  23.520] B: file chunk 13/32 received (512 B)
+[  25.860] B: file chunk 17/32 received (512 B)
+[  28.200] B: file chunk 21/32 received (512 B)
+[  30.540] B: file chunk 25/32 received (512 B)
+[  32.880] B: file chunk 29/32 received (512 B)
+[  34.640] B: file chunk 32/32 received (512 B)
+[  34.740] B: file complete: 16384 bytes, SHA-256 OK
+[  34.740] B:   sha256=
+5505bec5a17233a42fe3b12aebecd5ab697aa4fb73565f018344d12fdb8374b9
+[  34.740] B: sent FILE-OK; waiting for A's goodbye
+[  35.200] B: A says goodbye; metadata: BYE v1 reason=0 dur=34.9s bytes=16384 chunks=32 baud=9600 session=5fc932d2 sha256=5505bec5a17233a42fe3b12aebecd5ab697aa4fb73565f018344d12fdb8374b9
+[  35.200] B: TEARDOWN heard from peer; listening for GOODBYE/SK
+[  41.580] B: heard SK (end of contact); closing
+[  41.600] B: sent SK; closing
+[  41.620] B: heard SK (end of contact); closing
+[  41.660] B: heard SK (end of contact); closing
+[  42.860] B: call closed

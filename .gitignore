@@ -1,0 +1,11 @@
+# Build output
+bin/squawk
+*.o
+*.d
+*.a
+*.so
+
+# Editor / OS noise
+*.swp
+*~
+.DS_Store

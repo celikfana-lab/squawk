@@ -1,0 +1,30 @@
+[  10.000] B: joined the call; played ANSam answer tone; listening (scrambled + training preamble)
+[  12.620] B: handshake ESTABLISHED peer=a0a1a2a3 session=b5396bf7
+[  12.620] B: session b5396bf7; capability exchange starting
+[  13.000] B: CAPS received (features=03); common rates=9600 4800 2400
+[  13.380] B: CAPS received (features=03); common rates=9600 4800 2400
+[  13.760] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.140] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.520] B: RAW data path: 9600 baud raw bits
+[  14.520] B: TRY 9600 received; data phy ready, listening for probes
+[  14.560] B: PROBE 0 received; ACK sent (rate usable)
+[  15.260] B: file chunk 1/32 received (512 B)
+[  17.120] B: file chunk 5/32 received (512 B)
+[  18.980] B: file chunk 9/32 received (512 B)
+[  20.840] B: file chunk 13/32 received (512 B)
+[  22.700] B: file chunk 17/32 received (512 B)
+[  24.560] B: file chunk 21/32 received (512 B)
+[  26.420] B: file chunk 25/32 received (512 B)
+[  28.280] B: file chunk 29/32 received (512 B)
+[  29.660] B: file chunk 32/32 received (512 B)
+[  29.740] B: file complete: 16384 bytes, SHA-256 OK
+[  29.740] B:   sha256=
+fa27351922900ab95a44ea9fd8ab78ed11a3fd3f9cad03d44ddbe9b300e90005
+[  29.740] B: sent FILE-OK; waiting for A's goodbye
+[  29.940] B: A says goodbye; metadata: BYE v1 reason=0 dur=29.8s bytes=16384 chunks=32 baud=9600 session=b5396bf7 sha256=fa27351922900ab95a44ea9fd8ab78ed11a3fd3f9cad03d44ddbe9b300e90005
+[  29.940] B: TEARDOWN heard from peer; listening for GOODBYE/SK
+[  37.520] B: heard SK (end of contact); closing
+[  37.540] B: sent SK; closing
+[  37.560] B: heard SK (end of contact); closing
+[  37.580] B: heard SK (end of contact); closing
+[  38.920] B: call closed

@@ -1,0 +1,33 @@
+[  10.000] B: joined the call; played ANSam answer tone; listening (scrambled + training preamble)
+[  12.640] B: handshake ESTABLISHED peer=a0a1a2a3 session=fb1f4580
+[  12.640] B: session fb1f4580; capability exchange starting
+[  13.000] B: CAPS received (features=03); common rates=9600 4800 2400
+[  13.380] B: CAPS received (features=03); common rates=9600 4800 2400
+[  13.760] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.140] B: CAPS received (features=03); common rates=9600 4800 2400
+[  14.520] B: TRY 9600 received; data phy ready, listening for probes
+[  15.440] B: probe: no probe frames for 0.9 s -> back to control
+[  16.520] B: TRY 4800 received; data phy ready, listening for probes
+[  17.440] B: probe: no probe frames for 0.9 s -> back to control
+[  19.060] B: TRY 2400 received; data phy ready, listening for probes
+[  19.300] B: PROBE 0 received; ACK sent (rate usable)
+[  22.580] B: file chunk 1/32 received (512 B)
+[  31.940] B: file chunk 5/32 received (512 B)
+[  41.300] B: file chunk 9/32 received (512 B)
+[  50.680] B: file chunk 13/32 received (512 B)
+[  60.040] B: file chunk 17/32 received (512 B)
+[  69.400] B: file chunk 21/32 received (512 B)
+[  78.780] B: file chunk 25/32 received (512 B)
+[  88.140] B: file chunk 29/32 received (512 B)
+[  95.160] B: file chunk 32/32 received (512 B)
+[  95.520] B: file complete: 16384 bytes, SHA-256 OK
+[  95.520] B:   sha256=
+1c56d1c7cff0dcb9fe0375244b26c27a6a60676897116f17eca5fcfe2dc9ae09
+[  95.520] B: sent FILE-OK; waiting for A's goodbye
+[  96.720] B: A says goodbye; metadata: BYE v1 reason=0 dur=95.8s bytes=16384 chunks=32 baud=9600 session=fb1f4580 sha256=1c56d1c7cff0dcb9fe0375244b26c27a6a60676897116f17eca5fcfe2dc9ae09
+[  96.720] B: TEARDOWN heard from peer; listening for GOODBYE/SK
+[ 102.640] B: heard SK (end of contact); closing
+[ 102.660] B: sent SK; closing
+[ 102.820] B: heard SK (end of contact); closing
+[ 103.000] B: heard SK (end of contact); closing
+[ 103.780] B: call closed
